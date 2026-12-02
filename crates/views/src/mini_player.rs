@@ -354,7 +354,7 @@ fn drag_zone<E: InteractiveElement>(zone: E) -> E {
 /// cancels any pending release seek.
 #[derive(Clone, Debug, PartialEq, Eq)]
 struct SeekTargetIdentity {
-    track_id: Option<String>,
+    track_id: Option<music::TrackId>,
     title: String,
     device_id: Option<String>,
 }
